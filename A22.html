@@ -1,0 +1,28 @@
+<html>
+<head>
+    <title>My prog</title>
+</head>
+<body>
+    <h2>Random Numbers:</h2>
+    <p id="numbers"></p>
+
+    <h2>Current Date:</h2>
+    <p id="date"></p>
+    
+    <script>
+        
+        let result = "";
+        let TotalNumbers = 5;
+        for (let i = 1; i <= TotalNumbers; i++) {
+            let RandomNumber = Math.floor(Math.random() * 100) + 1;
+            result += RandomNumber + "<br>";
+        }
+        document.getElementById("numbers").innerHTML = result;
+
+        let today = new Date();
+        let fullDate = today.getDate() + "/" + (today.getMonth() + 1) + "/" + today.getFullYear();
+        
+        document.getElementById("date").innerHTML = fullDate;
+    </script>
+</body>
+</html>
